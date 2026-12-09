@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2b3fff">
+<title>Pragathi Udyog — Concept 5: Colour Mosaic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+:root{--b:#2b3fff;--y:#ffd23f;--p:#ff7eb6;--g:#22c58b;--k:#14141f;--w:#fffdf7}
+body{font:400 16px/1.5 'Space Grotesk',system-ui,sans-serif;background:var(--w);color:var(--k);padding-bottom:20px}
+h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:.98}
+.hero{background:var(--b);color:#fff;padding:84px 18px 26px;border-radius:0 0 34px 34px;position:relative;overflow:hidden}
+.tiles{position:absolute;inset:0;opacity:.18;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:1fr;gap:6px;padding:6px}
+.tiles i{border-radius:6px;background:#fff;animation:tw 3.2s ease-in-out infinite;animation-delay:calc(var(--n)*.17s);opacity:.25}
+@keyframes tw{50%{opacity:1;transform:scale(.88)}}
+.hero>*:not(.tiles){position:relative}
+.hero small{display:inline-block;background:var(--y);color:var(--k);font-weight:700;padding:6px 12px;border-radius:99px;font-size:12px}
+.hero h1{font-size:clamp(46px,15vw,76px);margin:16px 0}
+.hero h1 u{text-decoration:none;color:var(--y)}
+.hero p{max-width:30ch;opacity:.92;margin-bottom:22px}
+.btn{display:inline-block;background:var(--y);color:var(--k);font-weight:700;padding:15px 24px;border-radius:18px;box-shadow:0 5px 0 var(--k);transition:.15s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--k)}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff;margin-left:6px}
+.photo{margin:26px 0 0;height:230px;border-radius:26px;border:3px solid var(--k);box-shadow:6px 6px 0 var(--k);transform:rotate(-2deg);animation:wob 6s ease-in-out infinite alternate}
+.photo.ph{background-position:35% 45%}
+@keyframes wob{to{transform:rotate(1.5deg) translateY(-6px)}}
+section{padding:54px 16px 0}
+h2{font-size:42px;margin-bottom:6px}
+.sub{color:#6b6b78;margin-bottom:20px}
+.bento{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:12px}
+.t{position:relative;border-radius:26px;padding:16px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;border:3px solid var(--k);transition:transform .25s}
+.t:active{transform:scale(.95) rotate(-1deg)}
+.t .ph{position:absolute;inset:0;opacity:.9;mix-blend-mode:multiply}
+.t>*:not(.ph){position:relative}
+.t h3{font-size:24px}
+.t span{font-size:12px;font-weight:700;display:flex;align-items:center;gap:4px}
+.t.a{grid-column:span 2;grid-row:span 2;background:var(--p);color:var(--k)}
+.t.b{background:var(--y)}.t.c{background:var(--g)}.t.d{background:var(--b);color:#fff}.t.e{grid-column:span 2;background:var(--p)}
+.t.d .ph,.t.c .ph{opacity:.75}
+.t.a h3{font-size:40px;background:var(--w);padding:6px 12px;border-radius:14px;align-self:flex-start}
+.t:not(.a) h3{background:var(--w);color:var(--k);padding:4px 10px;border-radius:12px;align-self:flex-start}
+.t span{margin-top:6px;color:var(--k);background:var(--w);padding:3px 8px;border-radius:10px;align-self:flex-start}
+.stats{display:flex;gap:10px;overflow-x:auto;padding:46px 16px 4px;scrollbar-width:none}
+.stats::-webkit-scrollbar{display:none}
+.stats div{flex:0 0 140px;border:3px solid var(--k);border-radius:22px;padding:14px;background:var(--y)}
+.stats div:nth-child(2){background:var(--g)}.stats div:nth-child(3){background:var(--p)}
+.stats b{font-size:34px;display:block;letter-spacing:-.04em;line-height:1}
+.stats span{font-size:13px;font-weight:500}
+.contact{margin:50px 12px 0;background:var(--k);color:#fff;border-radius:34px;padding:32px 20px}
+.contact h2{color:var(--y)}
+.contact p{margin:10px 0}
+.contact .info{background:rgba(255,255,255,.08);border-radius:18px;padding:14px 16px;margin:14px 0 18px;line-height:1.7}
+.contact .btn{margin:0 6px 8px 0}
+.contact .btn.w{background:var(--g)}
+footer{text-align:center;font-size:12px;color:#7a7a86;padding:22px 16px 12px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="tiles" id="tiles"></div>
+  <small>Pragathi Udyog · RAK · Sikar</small>
+  <h1>Make your walls <u>pop.</u></h1>
+  <p>Tiles, bath &amp; fittings from your local RAK dealer. Bright ideas, solid quality.</p>
+  <a class="btn" href="#products">See products</a><a class="btn o" href="#contact">Contact</a>
+  <div class="photo ph"></div>
+</header>
+
+<section id="products">
+  <h2 class="rv">Pick a<br>category</h2><p class="sub rv">Everything for floors, walls &amp; baths.</p>
+  <div class="bento">
+    <a class="t a rv" href="#contact"><div class="ph p-wall"></div><h3>Wall Tiles</h3><span>Enquire →</span></a>
+    <a class="t b rv" href="#contact"><div class="ph p-floor"></div><h3>Floor</h3><span>Enquire →</span></a>
+    <a class="t c rv" href="#contact"><div class="ph p-san"></div><h3>Bath</h3><span>Enquire →</span></a>
+    <a class="t d rv" href="#contact"><div class="ph p-fit"></div><h3>Taps</h3><span>Enquire →</span></a>
+    <a class="t b rv" href="#contact"><div class="ph p-slab"></div><h3>Slabs</h3><span>Enquire →</span></a>
+    <a class="t e rv" href="#contact"><div class="ph p-floor" style="background-position:80% 100%"></div><h3>Not sure? Ask us</h3><span>Free advice →</span></a>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="rv"><b>100%</b><span>Genuine RAK</span></div>
+  <div class="rv"><b>1000+</b><span>Designs</span></div>
+  <div class="rv"><b>Free</b><span>Design help</span></div>
+</div>
+
+<section class="contact rv" id="contact" style="padding-top:32px">
+  <h2>Say hello!</h2>
+  <div class="info">📍 Main Road, Sikar, Rajasthan 332001<br>📞 +91 98XXX XXXXX<br>🕙 Mon–Sat · 10 AM – 8 PM</div>
+  <a class="btn" href="tel:+910000000000">Call</a><a class="btn w" href="https://wa.me/910000000000">WhatsApp</a>
+</section>
+<footer>© Pragathi Udyog, Sikar · Authorised RAK Dealer · Demo design</footer>
+<script src="common.js"></script>
+<script>
+const t=document.getElementById('tiles');
+for(let i=0;i<48;i++)t.insertAdjacentHTML('beforeend',`<i style="--n:${(i*7)%13}"></i>`);
+</script>
+</body>
+</html>

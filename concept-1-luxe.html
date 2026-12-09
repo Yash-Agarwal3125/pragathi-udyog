@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f3d2e">
+<title>Pragathi Udyog — Concept 1: Marble &amp; Gold</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+:root{--g:#0f3d2e;--g2:#0a2a20;--gold:#c2a15f;--ivory:#f7f2e8;--ink:#1c1c1a}
+body{font:400 16px/1.6 Jost,system-ui,sans-serif;background:var(--ivory);color:var(--ink);padding-bottom:78px}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.05}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 24px 56px;color:#fff;overflow:hidden}
+.hero .ph{position:absolute;inset:0;background-position:30% 40%;background-size:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12) translateX(-3%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,42,32,.35) 0%,rgba(10,42,32,.2) 35%,rgba(10,42,32,.92) 100%)}
+.hero>*{position:relative;z-index:2}
+.eyebrow{letter-spacing:.28em;font-size:11px;text-transform:uppercase;color:var(--gold);font-weight:500}
+.hero h1{font-size:clamp(46px,14vw,72px);margin:12px 0 14px;font-weight:600}
+.hero h1 em{color:var(--gold);font-weight:500}
+.hero p{max-width:34ch;opacity:.9;margin-bottom:26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:15px 26px;border-radius:2px;font-weight:500;letter-spacing:.08em;font-size:13px;text-transform:uppercase;transition:.25s}
+.btn.gold{background:var(--gold);color:var(--g2)}
+.btn.line{border:1px solid rgba(255,255,255,.6);color:#fff}
+.btn:active{transform:scale(.96)}
+.scroll{position:absolute;right:24px;bottom:62px;z-index:2;width:1px;height:54px;background:linear-gradient(var(--gold),transparent);animation:dr 2s infinite}
+@keyframes dr{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+section{padding:72px 0 8px}
+.wrap{padding:0 24px}
+.sec-h{margin-bottom:26px}
+.sec-h h2{font-size:42px;margin-top:8px}
+.sec-h h2 i{color:var(--g)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 24px 18px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.card{flex:0 0 74%;scroll-snap-align:center;background:#fff;box-shadow:0 14px 40px -18px rgba(15,61,46,.35);transition:transform .35s}
+.card:active{transform:scale(.98)}
+.card .ph{height:290px}
+.card div.t{padding:18px 20px 22px;border-top:3px solid var(--gold)}
+.card h3{font-size:28px;color:var(--g)}
+.card p{font-size:14px;color:#5b5b55;margin:4px 0 10px}
+.card span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.band{background:var(--g);color:#fff;margin-top:64px;padding:56px 24px;text-align:center;position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(45deg,#fff 0 1px,transparent 1px 26px),repeating-linear-gradient(-45deg,#fff 0 1px,transparent 1px 26px)}
+.band>*{position:relative}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.nums b{display:block;font:600 40px/1 'Cormorant Garamond',serif;color:var(--gold)}
+.nums small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.band h2{font-size:34px;margin-bottom:26px}
+.contact{padding:64px 24px 40px;background:var(--g2);color:#e9e3d3}
+.contact h2{font-size:40px;color:#fff;margin:8px 0 18px}
+.row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid rgba(194,161,95,.25)}
+.row svg{flex:0 0 22px;width:22px;height:22px;color:var(--gold);margin-top:2px}
+.row b{display:block;color:#fff;font-weight:500}
+.contact .btns{margin-top:26px}
+.contact .btn.line{border-color:var(--gold);color:var(--gold)}
+footer{background:#06180f;color:#8c9a92;text-align:center;font-size:12px;padding:18px 24px 100px}
+nav.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:99;display:flex;gap:2px;padding:6px;border-radius:99px;background:rgba(10,42,32,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+nav.tabs a{padding:11px 18px;border-radius:99px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#cfd8d2;font-weight:500;transition:.25s}
+nav.tabs a.on{background:var(--gold);color:var(--g2)}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+  <div class="ph"></div>
+  <div class="eyebrow">Authorised RAK Dealer · Sikar</div>
+  <h1>Where every<br>floor becomes <em>art</em></h1>
+  <p>Premium tiles, sanitaryware and bath fittings for homes that deserve the finer finish.</p>
+  <div class="btns"><a class="btn gold" href="#products">Explore Range</a><a class="btn line" href="#contact">Visit Showroom</a></div>
+  <div class="scroll"></div>
+</header>
+
+<section id="products">
+  <div class="wrap sec-h rv"><div class="eyebrow">Our Collections</div><h2>Crafted for <i>every room</i></h2></div>
+  <div class="strip">
+    <a class="card rv" href="#contact"><div class="ph p-wall"></div><div class="t"><h3>Wall Tiles</h3><p>Marble-look, glossy &amp; matte finishes.</p><span>Enquire →</span></div></a>
+    <a class="card rv" href="#contact"><div class="ph p-floor"></div><div class="t"><h3>Floor Tiles</h3><p>Large-format vitrified, built to last.</p><span>Enquire →</span></div></a>
+    <a class="card rv" href="#contact"><div class="ph p-san"></div><div class="t"><h3>Sanitaryware</h3><p>Wash basins, WCs &amp; vanity units.</p><span>Enquire →</span></div></a>
+    <a class="card rv" href="#contact"><div class="ph p-fit"></div><div class="t"><h3>Faucets &amp; Fittings</h3><p>Brushed gold, chrome &amp; matte black.</p><span>Enquire →</span></div></a>
+    <a class="card rv" href="#contact"><div class="ph p-slab"></div><div class="t"><h3>Slabs</h3><p>Seamless walls and countertops.</p><span>Enquire →</span></div></a>
+  </div>
+</section>
+
+<div class="band rv">
+  <div class="eyebrow">Why Pragathi Udyog</div>
+  <h2 style="margin-top:8px">Trusted by Sikar builders &amp; homeowners</h2>
+  <div class="nums"><div><b>100%</b><small>Genuine RAK</small></div><div><b>1000+</b><small>Designs</small></div><div><b>Free</b><small>Guidance</small></div></div>
+</div>
+
+<section class="contact" id="contact" style="padding-top:64px">
+  <div class="eyebrow rv">Get in touch</div><h2 class="rv">Visit our showroom</h2>
+  <div class="row rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Pragathi Udyog</b>Main Road, Sikar, Rajasthan 332001</div></div>
+  <div class="row rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><div><b>Call us</b>+91 98XXX XXXXX</div></div>
+  <div class="row rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hours</b>Mon–Sat · 10 AM – 8 PM</div></div>
+  <div class="btns rv"><a class="btn gold" href="tel:+910000000000">Call Now</a><a class="btn line" href="https://wa.me/910000000000">WhatsApp</a></div>
+</section>
+<footer>© Pragathi Udyog, Sikar · Authorised RAK Dealer · Demo design</footer>
+
+<nav class="tabs"><a href="#home" class="on">Home</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+<script src="common.js"></script>
+<script>
+const links=[...document.querySelectorAll('nav.tabs a')],secs=links.map(a=>document.querySelector(a.hash));
+addEventListener('scroll',()=>{let i=0;secs.forEach((s,n)=>{if(s.getBoundingClientRect().top<innerHeight*.45)i=n});links.forEach((a,n)=>a.classList.toggle('on',n==i))},{passive:true});
+</script>
+</body>
+</html>

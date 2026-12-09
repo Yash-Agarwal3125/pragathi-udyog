@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101114">
+<title>Pragathi Udyog — Design Concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+body{font:400 15px/1.5 Inter,system-ui,sans-serif;background:#101114;color:#f3f3f5;padding:0 18px 40px;min-height:100svh;background-image:radial-gradient(circle at 80% -10%,rgba(194,161,95,.18),transparent 45%),radial-gradient(circle at -10% 40%,rgba(14,159,148,.14),transparent 40%)}
+header{padding:56px 0 26px}
+.tag{display:inline-block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#c2a15f;font-weight:700;border:1px solid rgba(194,161,95,.5);padding:6px 12px;border-radius:99px}
+h1{font-size:clamp(34px,10vw,48px);font-weight:800;letter-spacing:-.035em;line-height:1.04;margin:16px 0 10px}
+header p{color:#9a9ba6;max-width:36ch}
+.list{display:grid;gap:14px}
+.d{display:block;position:relative;border-radius:24px;overflow:hidden;min-height:150px;padding:20px;color:#fff;box-shadow:0 14px 34px -14px rgba(0,0,0,.7);transition:transform .25s;isolation:isolate}
+.d:active{transform:scale(.97)}
+.d::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--bg)}
+.d .ph{position:absolute;right:-30px;top:0;bottom:0;width:48%;z-index:-1;opacity:.55;-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%);mask-image:linear-gradient(90deg,transparent,#000 60%);background-position:35% 45%;background-size:240%;transition:transform .6s}
+.d:active .ph{transform:scale(1.1)}
+.d small{font-weight:700;font-size:11px;letter-spacing:.16em;opacity:.7}
+.d h2{font-size:24px;font-weight:800;letter-spacing:-.02em;margin:4px 0 4px}
+.d p{font-size:13px;opacity:.8;max-width:22ch}
+.sw{display:flex;gap:6px;margin-top:14px;align-items:center}
+.sw i{width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.7)}
+.sw b{margin-left:auto;font-size:13px;background:rgba(255,255,255,.95);color:#111;padding:7px 14px;border-radius:99px}
+footer{text-align:center;color:#6c6d78;font-size:12px;margin-top:28px}
+.back{display:none}
+</style>
+</head>
+<body>
+<header class="rv">
+  <span class="tag">Design Concepts · Demo</span>
+  <h1>Pragathi Udyog<br>website designs</h1>
+  <p>Authorised RAK dealer, Sikar. Tap a concept to preview it on your phone, then use <b>All designs</b> to come back.</p>
+</header>
+<div class="list">
+  <a class="d rv" href="concept-1-luxe.html" style="--bg:linear-gradient(135deg,#0f3d2e,#0a2a20)"><div class="ph ph"></div><small>CONCEPT 1</small><h2>Marble &amp; Gold</h2><p>Luxury, elegant, showroom feel.</p><div class="sw"><i style="background:#0f3d2e"></i><i style="background:#c2a15f"></i><i style="background:#f7f2e8"></i><b>Preview →</b></div></a>
+  <a class="d rv" href="concept-2-bold.html" style="--bg:linear-gradient(135deg,#1b1b1b,#0e0e0e)"><div class="ph ph"></div><small>CONCEPT 2</small><h2>Bold Industrial</h2><p>Strong type, call-first, dealer energy.</p><div class="sw"><i style="background:#0e0e0e"></i><i style="background:#ff5a1f"></i><i style="background:#f2f0ea"></i><b>Preview →</b></div></a>
+  <a class="d rv" href="concept-3-fresh.html" style="--bg:linear-gradient(135deg,#0e9f94,#087a72)"><div class="ph ph"></div><small>CONCEPT 3</small><h2>Fresh Modern</h2><p>App-like, clean, filterable products.</p><div class="sw"><i style="background:#0e9f94"></i><i style="background:#ffb648"></i><i style="background:#e8f6f4"></i><b>Preview →</b></div></a>
+  <a class="d rv" href="concept-4-heritage.html" style="--bg:linear-gradient(135deg,#a8402a,#7d2c1b)"><div class="ph ph"></div><small>CONCEPT 4</small><h2>Rajasthani Heritage</h2><p>Local pride, arches, Hindi touches.</p><div class="sw"><i style="background:#a8402a"></i><i style="background:#e0a526"></i><i style="background:#1d2b5e"></i><b>Preview →</b></div></a>
+  <a class="d rv" href="concept-5-mosaic.html" style="--bg:linear-gradient(135deg,#2b3fff,#1a28c4)"><div class="ph ph"></div><small>CONCEPT 5</small><h2>Colour Mosaic</h2><p>Playful, bright, bento grid.</p><div class="sw"><i style="background:#2b3fff"></i><i style="background:#ffd23f"></i><i style="background:#ff7eb6"></i><b>Preview →</b></div></a>
+</div>
+<footer>Placeholder photos &amp; contact details · Photo: Unsplash</footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.setProperty('--d',(i%3)*.08+'s');io.observe(el)});
+</script>
+</body>
+</html>
