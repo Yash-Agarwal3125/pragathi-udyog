@@ -9,8 +9,8 @@ Site is **primarily for phones**: design, build and test mobile-first (~390px wi
 - Contact info (address, phone, WhatsApp, hours) at the **end of every page**.
 
 ## Current phase: design-concept demo
-- `index.html` is a hub listing every concept; each concept has a **back button** ("All designs") to return to it.
-- One page + one tab per concept, `concept-N-name.html`. Polished, no mistakes, with animations/effects where the design calls for them.
+- `index.html` is a hub listing every design (8) with 4 colour schemes each; dots open a scheme via `?t=N`. Every page has a palette picker (top right, driven by `window.THEMES` + `html[data-t]` CSS vars) and a **back button** ("All designs") top left.
+- One page per design, `concept-N-name.html`. Polished, no mistakes, with animations/effects where the design calls for them. To add a scheme: add a `html[data-t="N"]{--vars}` block and a `THEMES` entry, and the matching dot in `index.html`.
 - Placeholder (boilerplate) photos only: `img/` (Unsplash). Contact details are placeholders (`+91 98XXX XXXXX`, `wa.me/910000000000`) until the client supplies real ones.
 - Product categories are an assumption (floor tiles, wall tiles, sanitaryware, faucets & fittings, slabs). Confirm with the client.
 

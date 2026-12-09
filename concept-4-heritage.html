@@ -9,10 +9,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Hind:wght@400;500;600&family=Yatra+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="common.css">
 <style>
-:root{--tc:#a8402a;--sand:#f7ead2;--sand2:#efdbb6;--ind:#1d2b5e;--mus:#e0a526}
+:root{--tc:#a8402a;--sand:#f7ead2;--sand2:#efdbb6;--ind:#1d2b5e;--mus:#e0a526;--mus2:var(--mus2);--dk:#3a2418;--dk2:#2a1810}
 /* repeating diamond (jaali-style) pattern */
 .jaali{background-color:var(--tc);background-image:linear-gradient(45deg,rgba(255,255,255,.1) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.1) 75%),linear-gradient(45deg,rgba(255,255,255,.1) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.1) 75%);background-size:36px 36px;background-position:0 0,18px 18px}
-body{font:400 16px/1.6 Hind,system-ui,sans-serif;background:var(--sand);color:#3a2418}
+body{font:400 16px/1.6 Hind,system-ui,sans-serif;background:var(--sand);color:var(--dk)}
 h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;line-height:1.1}
 .hero{padding:80px 22px 0;text-align:center;color:var(--sand);position:relative;overflow:hidden}
 .hero .hi{font:400 20px 'Yatra One',serif;color:var(--mus);letter-spacing:.04em}
@@ -22,8 +22,8 @@ h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;line-height:1.1}
 @keyframes up{from{transform:translateY(80px);opacity:0}}
 .arch .ph{position:absolute;inset:0;background-position:42% 45%;animation:zm 16s ease-in-out infinite alternate}
 @keyframes zm{to{transform:scale(1.15)}}
-.btn{display:inline-block;background:var(--mus);color:#3a1a0c;font-weight:600;padding:14px 30px;border-radius:99px;letter-spacing:.04em;transition:.2s;box-shadow:0 8px 0 -2px #8d6411}
-.btn:active{transform:translateY(5px);box-shadow:0 3px 0 -2px #8d6411}
+.btn{display:inline-block;background:var(--mus);color:#3a1a0c;font-weight:600;padding:14px 30px;border-radius:99px;letter-spacing:.04em;transition:.2s;box-shadow:0 8px 0 -2px var(--mus2)}
+.btn:active{transform:translateY(5px);box-shadow:0 3px 0 -2px var(--mus2)}
 .border{height:22px;background:var(--ind);background-image:radial-gradient(circle at 11px 11px,var(--mus) 4px,transparent 5px);background-size:22px 22px}
 section{padding:60px 20px 0}
 .head{text-align:center;margin-bottom:30px}
@@ -49,14 +49,17 @@ section{padding:60px 20px 0}
 .contact{padding:56px 22px 36px;color:var(--sand);text-align:center}
 .contact h2{font-size:34px;margin-bottom:6px}
 .contact .hi{font:400 18px 'Yatra One';color:var(--mus);margin-bottom:22px}
-.box{background:rgba(58,36,24,.35);border:1px solid rgba(224,165,38,.5);border-radius:18px;padding:6px 18px;text-align:left;margin-bottom:22px;backdrop-filter:blur(4px)}
-.box div{padding:14px 0;border-bottom:1px dashed rgba(224,165,38,.4)}
+.box{background:color-mix(in srgb,var(--dk) 35%,transparent);border:1px solid color-mix(in srgb,var(--mus) 50%,transparent);border-radius:18px;padding:6px 18px;text-align:left;margin-bottom:22px;backdrop-filter:blur(4px)}
+.box div{padding:14px 0;border-bottom:1px dashed color-mix(in srgb,var(--mus) 40%,transparent)}
 .box div:last-child{border:0}
 .box small{display:block;color:var(--mus);letter-spacing:.14em;text-transform:uppercase;font-size:11px;font-weight:600}
-footer{background:#2a1810;color:#b89a80;text-align:center;font-size:12px;padding:16px}
+footer{background:var(--dk2);color:#b89a80;text-align:center;font-size:12px;padding:16px}
 .float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:99;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.35);animation:bob 2.4s ease-in-out infinite}
 .float svg{width:28px;height:28px;color:#fff}
 @keyframes bob{50%{transform:translateY(-6px)}}
+html[data-t="1"]{--tc:#c2185b;--sand:#fdeef3;--ind:#3b1a5a;--mus:#f2b134;--mus2:#9a6a0c;--dk:#3a1830;--dk2:#2a0f22}
+html[data-t="2"]{--tc:#b8741a;--sand:#faf0dc;--ind:#3b2a14;--mus:#e8c36a;--mus2:#8a6a1c;--dk:#3a2a14;--dk2:#2a1d0c}
+html[data-t="3"]{--tc:#1f6fb2;--sand:#eef6fb;--ind:#0e2a47;--mus:#f0b429;--mus2:#92660a;--dk:#12283d;--dk2:#0b1a2a}
 </style>
 </head>
 <body>
@@ -98,6 +101,7 @@ footer{background:#2a1810;color:#b89a80;text-align:center;font-size:12px;padding
 </section>
 <footer>© Pragathi Udyog, Sikar · Authorised RAK Dealer · Demo design</footer>
 <a class="float" href="https://wa.me/910000000000" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 01-13.4 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></a>
+<script>window.THEMES=[{n:'Terracotta',c:['#a8402a','#e0a526','#1d2b5e']},{n:'Jaipur Pink',c:['#c2185b','#f2b134','#3b1a5a']},{n:'Jaisalmer Gold',c:['#b8741a','#e8c36a','#3b2a14']},{n:'Jodhpur Blue',c:['#1f6fb2','#f0b429','#0e2a47']}]</script>
 <script src="common.js"></script>
 </body>
 </html>

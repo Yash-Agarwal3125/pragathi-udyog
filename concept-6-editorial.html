@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pragathi Udyog — Concept 6: Minimal Editorial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+:root{--bg:#f4efe6;--ink:#161513;--ac:#c4532d;--mute:#77726a;--line:rgba(22,21,19,.16)}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'DM Sans',system-ui,sans-serif;padding:0 22px}
+h1,h2{font-family:'DM Serif Display',serif;font-weight:400;line-height:1}
+.top{padding:70px 0 0;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:14px;margin-top:0}
+h1{font-size:clamp(58px,19vw,92px);letter-spacing:-.03em;margin:28px 0 20px}
+h1 i{color:var(--ac)}
+.lead{color:var(--mute);max-width:30ch;margin-bottom:26px}
+.link{display:inline-flex;gap:10px;align-items:center;border-bottom:2px solid var(--ink);padding-bottom:4px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;transition:.25s}
+.link:active{gap:18px;color:var(--ac);border-color:var(--ac)}
+.photo{margin:34px -22px 0;height:420px;position:relative;overflow:hidden}
+.photo .ph{position:absolute;inset:0;background-position:45% 45%;filter:grayscale(1) contrast(1.05);animation:rev 1.6s cubic-bezier(.2,.7,.2,1) both,sl 20s ease-in-out infinite alternate}
+@keyframes rev{from{clip-path:inset(100% 0 0 0)}}
+@keyframes sl{to{transform:scale(1.14)}}
+.photo::after{content:"";position:absolute;inset:0;background:var(--ac);mix-blend-mode:multiply;opacity:.55}
+.cap{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+section{padding:78px 0 0}
+.lab{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ac);font-weight:700}
+h2{font-size:clamp(40px,12vw,56px);margin:10px 0 26px;letter-spacing:-.02em}
+.li{display:flex;align-items:center;gap:16px;padding:18px 0;border-top:1px solid var(--line);transition:padding .3s}
+.li:last-of-type{border-bottom:1px solid var(--line)}
+.li:active{padding-left:10px}
+.li small{font-size:12px;color:var(--ac);font-weight:700;width:22px}
+.li b{font:400 30px 'DM Serif Display',serif;flex:1;letter-spacing:-.01em}
+.li .ph{width:62px;height:62px;border-radius:50%;filter:grayscale(1);transition:.4s}
+.li:active .ph{filter:none;transform:rotate(12deg) scale(1.1)}
+.li em{font-style:normal;font-size:20px}
+.quote{font:400 clamp(28px,8.5vw,38px)/1.15 'DM Serif Display',serif;padding:70px 0 0}
+.quote i{color:var(--ac)}
+.quote small{display:block;font:500 12px 'DM Sans';letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-top:18px}
+.contact{margin:80px -22px 0;background:var(--ink);color:var(--bg);padding:56px 22px 34px}
+.contact h2{color:var(--bg)}
+.contact a.big{display:block;font:400 clamp(34px,10.5vw,46px) 'DM Serif Display',serif;margin:12px 0 4px;letter-spacing:-.02em;transition:.2s}
+.contact a.big:active{color:var(--ac)}
+.contact p{opacity:.65;font-size:14px;margin-bottom:18px}
+.contact .meta{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;margin-top:22px;font-size:14px;opacity:.85;line-height:1.8}
+.contact .link{border-color:var(--bg);color:var(--bg)}
+footer{margin:0 -22px;background:var(--ink);color:#8b867d;font-size:12px;text-align:center;padding:14px 22px 26px;border-top:1px solid rgba(255,255,255,.12)}
+html[data-t="1"]{--bg:#ffffff;--ink:#0d1b3d;--ac:#2f5bea;--mute:#6b7388;--line:rgba(13,27,61,.14)}
+html[data-t="2"]{--bg:#121110;--ink:#f1ebe0;--ac:#d6ff3d;--mute:#9a948a;--line:rgba(241,235,224,.16)}
+html[data-t="2"] .contact{background:#f1ebe0;color:#121110}
+html[data-t="2"] .contact h2{color:#121110}
+html[data-t="2"] .contact .link{border-color:#121110;color:#121110}
+html[data-t="2"] .contact .meta{border-color:rgba(0,0,0,.2)}
+html[data-t="2"] .contact a.big:active{color:#7a9600}
+html[data-t="2"] footer{background:#f1ebe0;color:#6f6a60;border-color:rgba(0,0,0,.12)}
+html[data-t="3"]{--bg:#e4eadc;--ink:#1d2b1f;--ac:#5c8a3a;--mute:#6a7a68;--line:rgba(29,43,31,.18)}
+</style>
+</head>
+<body>
+<div class="top"><span>Pragathi Udyog</span><span>Sikar · RAK</span></div>
+<header>
+  <h1>Space,<br>made <i>beautiful.</i></h1>
+  <p class="lead">Authorised RAK dealer. Tiles, sanitaryware and fittings — chosen with care.</p>
+  <a class="link" href="#products">View the range <span>→</span></a>
+  <div class="photo"><div class="ph"></div></div>
+  <div class="cap"><span>Fig. 01</span><span>Marble · Brass · Green</span></div>
+</header>
+
+<section id="products">
+  <div class="lab rv">The Collection</div><h2 class="rv">Five things we do well</h2>
+  <a class="li rv" href="#contact"><small>01</small><b>Floor Tiles</b><div class="ph p-floor"></div><em>→</em></a>
+  <a class="li rv" href="#contact"><small>02</small><b>Wall Tiles</b><div class="ph p-wall"></div><em>→</em></a>
+  <a class="li rv" href="#contact"><small>03</small><b>Sanitaryware</b><div class="ph p-san"></div><em>→</em></a>
+  <a class="li rv" href="#contact"><small>04</small><b>Fittings</b><div class="ph p-fit"></div><em>→</em></a>
+  <a class="li rv" href="#contact"><small>05</small><b>Slabs</b><div class="ph p-slab"></div><em>→</em></a>
+</section>
+
+<p class="quote rv">“Genuine products, honest advice, <i>delivered</i> across Sikar.”<small>— The Pragathi Udyog promise</small></p>
+
+<section class="contact" id="contact">
+  <div class="lab rv" style="color:var(--ac)">Contact</div><h2 class="rv">Let’s talk</h2>
+  <a class="big rv" href="tel:+910000000000">+91 98XXX XXXXX</a><p class="rv">Call or WhatsApp, Mon–Sat 10 AM – 8 PM</p>
+  <a class="link rv" href="https://wa.me/910000000000">WhatsApp us →</a>
+  <div class="meta rv">Pragathi Udyog<br>Main Road, Sikar, Rajasthan 332001</div>
+</section>
+<footer>© Pragathi Udyog, Sikar · Authorised RAK Dealer · Demo design</footer>
+<script>window.THEMES=[{n:'Cream & Rust',c:['#f4efe6','#161513','#c4532d']},{n:'Paper & Cobalt',c:['#ffffff','#0d1b3d','#2f5bea']},{n:'Ink & Lime',c:['#121110','#f1ebe0','#d6ff3d']},{n:'Sage & Fern',c:['#e4eadc','#1d2b1f','#5c8a3a']}]</script>
+<script src="common.js"></script>
+</body>
+</html>
