@@ -8,7 +8,14 @@ Site is **primarily for phones**: design, build and test mobile-first (~390px wi
 - Landing page (home) + a separate tab/page for each product category the shop sells.
 - Contact info (address, phone, WhatsApp, hours) at the **end of every page**.
 
-## Current phase: design-concept demo
+## Current phase: full website (client chose Marble & Gold, Burgundy & Rose scheme)
+- Real site lives in `site/` (`site/index.html`, one page per product category, `site.css`, `site.js`). Live: https://yash-agarwal3125.github.io/pragathi-udyog/site/
+- Landing is image-led with almost no text: slow linear auto-scrolling carousel of finished spaces (CSS transform only, **no fades/zoom/per-card effects**, it was jittery on phones), RAK logo, product tiles. Do not add animation to the carousel.
+- Contact details and the product list are defined once at the top of `site/site.js` (`CONTACT`, `CATS`). Swap placeholders there. Contact footer is injected at the end of every page.
+- `site/img/rak-logo*.svg` are PLACEHOLDERS; replace with the official RAK logo files supplied by the client/RAK.
+- Test checklist before pushing: phone widths 390/360/320, contrast of text vs background (esp. text over photos), tap targets >= 44px, no sideways scroll, console clean, carousel steady. Bump `?v=N` on css/js links in each page when changing them.
+
+## Earlier phase: design-concept demo (kept at repo root)
 - `index.html` is a hub listing every design (8) with 4 colour schemes each; dots open a scheme via `?t=N`. Every page has a palette picker (top right, driven by `window.THEMES` + `html[data-t]` CSS vars) and a **back button** ("All designs") top left.
 - One page per design, `concept-N-name.html`. Polished, no mistakes, with animations/effects where the design calls for them. To add a scheme: add a `html[data-t="N"]{--vars}` block and a `THEMES` entry, and the matching dot in `index.html`.
 - Placeholder (boilerplate) photos only: `img/` (Unsplash). Contact details are placeholders (`+91 98XXX XXXXX`, `wa.me/910000000000`) until the client supplies real ones.

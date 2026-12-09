@@ -33,6 +33,11 @@ header p{color:#9a9ba6;max-width:36ch}
 .hint{font-size:12px;color:#9a9ba6;margin:0 2px 16px}
 footer{text-align:center;color:#6c6d78;font-size:12px;margin-top:28px}
 .back{display:none}
+.sel{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 18px;padding:16px 18px;border-radius:20px;background:linear-gradient(135deg,#5a1a2b,#3d1019);border:1.5px solid #d4a28a;color:#fff;box-shadow:0 14px 34px -14px rgba(212,162,138,.5)}
+.sel small{display:block;font-size:11px;letter-spacing:.16em;color:#f0c9b6;font-weight:700}
+.sel b{font-size:17px}
+.sel i{font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;background:#d4a28a;color:#25080f;display:grid;place-items:center;font-size:18px}
+.sel:active{transform:scale(.98)}
 </style>
 </head>
 <body>
@@ -42,6 +47,7 @@ footer{text-align:center;color:#6c6d78;font-size:12px;margin-top:28px}
   <p class="hint" style="margin-top:-2px"><b id="cnt"></b></p>
   <p>Authorised RAK dealer, Sikar. Tap a design to preview it. Tap a <b>colour dot</b> to open it in that colour scheme. Inside any design, use the palette button (top right) to switch colours and <b>All designs</b> (top left) to come back.</p>
 </header>
+<a class="sel rv" href="site/"><span><small>CLIENT PICK · FULL WEBSITE</small><b>Marble &amp; Gold — Burgundy &amp; Rose</b></span><i>→</i></a>
 <div class="list" id="list"></div>
 <footer>Placeholder photos &amp; contact details · Photo: Unsplash</footer>
 <script>
