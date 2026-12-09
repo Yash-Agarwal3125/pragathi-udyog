@@ -7,7 +7,7 @@
 <title>Pragathi Udyog — Concept 1: Marble &amp; Gold</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="common.css?v=2">
 <style>
 :root{--g:#0f3d2e;--g2:#0a2a20;--g3:#06180f;--gold:#c2a15f;--gold2:var(--gold2);--ivory:#f7f2e8;--ink:#1c1c1a}
 body{font:400 16px/1.6 Jost,system-ui,sans-serif;background:var(--ivory);color:var(--ink);padding-bottom:78px}
@@ -103,7 +103,7 @@ html[data-t="3"]{--g:#2b2b2e;--g2:#1c1c1e;--g3:#101011;--gold:#c8794a;--gold2:#e
 
 <nav class="tabs"><a href="#home" class="on">Home</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
 <script>window.THEMES=[{n:'Emerald & Gold',c:['#0f3d2e','#c2a15f','#f7f2e8']},{n:'Navy & Champagne',c:['#14213d','#d9b86c','#f6f3ee']},{n:'Burgundy & Rose',c:['#5a1a2b','#d4a28a','#faf3ef']},{n:'Charcoal & Copper',c:['#2b2b2e','#c8794a','#f4f1ec']}]</script>
-<script src="common.js"></script>
+<script src="common.js?v=2"></script>
 <script>
 const links=[...document.querySelectorAll('nav.tabs a')],secs=links.map(a=>document.querySelector(a.hash));
 addEventListener('scroll',()=>{let i=0;secs.forEach((s,n)=>{if(s.getBoundingClientRect().top<innerHeight*.45)i=n});links.forEach((a,n)=>a.classList.toggle('on',n==i))},{passive:true});
