@@ -14,6 +14,12 @@ const CATS={
  'slabs':{title:'Slabs',menu:'Slabs',intro:'Large slabs for countertops, islands and wall cladding.',cover:['kitchen-marble',60,70,1.4],
   items:[['Kitchen Countertops','Seamless surfaces that look stunning.','kitchen-marble',60,62,2],['Island Slabs','Waterfall edges and bold veining.','kitchen-marble',70,75,1.8],['Wall Cladding','Floor-to-ceiling marble effect.','bath-green',23,37,2.4],['Vanity Tops','Elegant tops for bathroom vanities.','bath-green',80,58,2.8]]}
 };
+// SAMPLE CONTENT: replace with real brands, project photos (put them in img/) and real customer words.
+const BRANDS=['RAK Ceramics','Astral','Brand 3','Brand 4','Brand 5','Brand 6'];
+// [photo in img/, project title, place]
+const PROJECTS=[['living-floor','Living room flooring','Sikar'],['bath-green','Marble bathroom','Sikar'],['kitchen-marble','Kitchen island','Sikar'],['bath-basin','Bathroom fittings','Sikar']];
+// [quote, customer name, project]
+const REVIEWS=[['Sample review. Your customer\u2019s own words about the tiles and service go here.','Customer name','Home flooring'],['Sample review. A few lines about how the team helped choose the design.','Customer name','Bathroom renovation'],['Sample review. A few lines about delivery, quality and after-sales help.','Customer name','Kitchen slab']];
 const ICON={
  menu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
  close:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
@@ -31,7 +37,7 @@ document.body.insertAdjacentHTML('afterbegin',`
 <header class="bar"><a class="brand" href="index.html" aria-label="Pragathi Udyog home"><img src="img/rak-logo.svg" alt="RAK" width="86" height="34"><span>Pragathi<br>Udyog</span></a>
 <button class="menu-btn" id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="sheet">${ICON.menu}</button></header>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu"><div class="top"><small>Menu</small><button class="menu-btn" id="mc" aria-label="Close menu">${ICON.close}</button></div>
-<nav>${links.map(([n,h,k])=>`<a href="${h}"${k==cur?' aria-current="page"':''}>${n}<span>→</span></a>`).join('')}<a href="#contact" data-close>Contact<span>↓</span></a></nav>
+<nav>${links.map(([n,h,k])=>`<a href="${h}"${k==cur?' aria-current="page"':''}>${n}<span>→</span></a>`).join('')}<a href="index.html#projects" data-close>Projects<span>→</span></a><a href="index.html#reviews" data-close>Testimonials<span>→</span></a><a href="#contact" data-close>Contact<span>↓</span></a></nav>
 <div class="cta"><a class="btn rose block" href="tel:${CONTACT.tel}">${ICON.phone}Call ${CONTACT.phone}</a><a class="btn ghost block" href="${wa('Hello Pragathi Udyog, I would like to enquire about your products.')}">${ICON.wa}WhatsApp</a></div></div>`);
 const sheet=document.getElementById('sheet'),mb=document.getElementById('mb');
 const setMenu=o=>{sheet.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)document.getElementById('mc').focus();else mb.focus({preventScroll:true})};
@@ -52,6 +58,13 @@ if(main&&CATS[cur]){
 // home tiles
 const tiles=document.getElementById('tiles');
 if(tiles)tiles.innerHTML=Object.entries(CATS).map(([k,c])=>`<a class="tile rv" href="${k}.html">${pic(c.cover,c.title+' – sample photo')}<div class="lbl"><h3>${c.title}</h3><span>View range →</span></div></a>`).join('');
+// home: brand strip, projects, testimonials
+if(tiles){
+  // set is listed 6x: wider than any screen, and the -50% loop is seamless; copies hidden from screen readers
+  document.getElementById('brands').innerHTML=[0,1,2,3,4,5].map(n=>`<ul${n?' aria-hidden="true"':''}>${BRANDS.map(b=>`<li>${b}</li>`).join('')}</ul>`).join('');
+  document.getElementById('projs').innerHTML=PROJECTS.map(([i,t,p])=>`<figure><img src="img/${i}.jpg" alt="${t}, ${p}" loading="lazy" decoding="async"><figcaption><b>${t}</b>${p} · Sample photo</figcaption></figure>`).join('');
+  document.getElementById('quotes').innerHTML=REVIEWS.map(([q,n,p])=>`<figure class="quote"><blockquote>“${q}”</blockquote><figcaption><b>${n}</b>${p}</figcaption></figure>`).join('');
+}
 // carousel: duplicate the set so a -50% shift loops seamlessly; no JS = plain swipe row
 const car=document.querySelector('.car');
 if(car&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
